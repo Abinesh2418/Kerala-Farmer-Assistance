@@ -53,7 +53,8 @@ The solution features a dual-interface architecture:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/DCode-v05/Kerala-Farmer-Assistance.git
+git clone https://github.com/Abinesh2418/Kerala-Farmer-Assistance.git
+
 cd Kerala-Farmer-Assistance
 ```
 
@@ -140,6 +141,9 @@ Contributions are welcome to improve the lives of farmers!
 
 ---
 
-## Contact
-- **GitHub:** [DCode-v05](https://github.com/DCode-v05)
-- **Email:** denistanb05@gmail.com
+## 📬 Contact
+For any queries or suggestions, feel free to reach out:
+
+- 📧 **Email:** abineshbalasubramaniyam@gmail.com
+- 💼 **LinkedIn:** [linkedin.com/in/abinesh-b-1b14a1290/](https://linkedin.com/in/abinesh-b-1b14a1290/)
+- 🐙 **GitHub:** [github.com/Abinesh2418](https://github.com/Abinesh2418)
